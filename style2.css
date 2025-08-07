@@ -1,0 +1,110 @@
+body {
+  margin: 0;
+  font-family: 'Segoe UI', sans-serif;
+  background-color: crimson;
+  color: #f0f0f0;
+}
+
+header {
+  text-align: center;
+  padding: 2rem;
+  background-color: #1a1a1a;
+  border-bottom: 2px solid #0f0f0f;
+}
+
+header h1 {
+  font-size: clamp(2rem, 5vw, 3.5rem); /* responsivo */
+  color: crimson;
+}
+
+header p {
+  font-size: clamp(1rem, 2.5vw, 1.5rem); /* responsivo */
+  color: #f0f0f0;
+}
+.img-container {
+  text-align: center;
+  margin: 2rem 0;
+}
+
+.img-container img {
+  max-width: 100%;
+  width: 400px;
+  border-radius: 10px;
+  box-shadow: 0 0 10px rgba(0,0,0,0.5);
+  border: 3px solid #0f0f0f;
+}
+
+.container {
+  display: flex;
+  flex-wrap: wrap;
+  padding: 2rem;
+  gap: 2rem;
+  justify-content: center;
+  align-items: flex-start;
+}
+
+.sukuna-img {
+  max-width: 100%;
+  width: 300px;
+  border: 3px solid #0f0f0f;
+  border-radius: 10px;
+  box-shadow: 0 0 10px rgba(0,0,0,0.5);
+}
+
+.info {
+  max-width: 100%;
+  width: 600px;
+}
+
+.info h2 {
+  font-size: clamp(1.5rem, 4vw, 2.5rem); /* responsivo */
+  color: #0f0f0f;
+  margin-top: 1rem;
+}
+
+.info p,
+ul {
+  font-size: clamp(1rem, 2.5vw, 1.4rem); /* responsivo */
+}
+
+ul {
+  list-style: square;
+  padding-left: 1.2rem;
+}
+
+footer {
+  text-align: center;
+  padding: 1rem;
+  background-color: #1a1a1a;
+  border-top: 2px solid crimson;
+  font-size: clamp(0.8rem, 2vw, 1rem); /* responsivo */
+}
+
+footer p {
+  color: #f0f0f0;
+}
+a{
+    text-decoration: none;
+}
+.botao-wiki {
+  display: inline-block;
+  padding: 12px 24px;
+  background-color: #1a1a1a;
+  color: #fff;
+  text-decoration: none;
+  border-radius: 10px;
+  font-size: 16px;
+  font-weight: bold;
+  
+  margin-top: 20px;
+  box-shadow: 0 4px 6px rgba(0, 0, 0, 0.2);
+}
+
+
+
+@media (max-width: 600px) {
+  .botao-wiki {
+    font-size: 14px;
+    padding: 10px 20px;
+  }
+}
